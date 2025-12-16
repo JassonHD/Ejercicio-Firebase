@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "277178426614",
+    "project_id": "crud-f-7c114",
+    "storage_bucket": "crud-f-7c114.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:277178426614:android:cfeadccea16bb57f70b8d7",
+        "android_client_info": {
+          "package_name": "com.example.ejerciciofirebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCFoXiPcOML4KK1us4_MkPpZCaHyZb7EX0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:277178426614:android:874e55518acdc4bc70b8d7",
+        "android_client_info": {
+          "package_name": "com.example.fcrud"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCFoXiPcOML4KK1us4_MkPpZCaHyZb7EX0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
